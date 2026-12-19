@@ -1,0 +1,82 @@
+{
+  "extraction": {
+    "human": {
+      "side": "human",
+      "docs": 500,
+      "total_raw_tokens": 198579,
+      "total_valid_tokens": 195318,
+      "by_length": {
+        "4": {
+          "eligible_windows": 160944,
+          "dropped_invalid_windows": 2963,
+          "distinct_ngrams": 154274,
+          "qualifying_frames_all_slots": 1559,
+          "qualifying_initial": 474,
+          "qualifying_medial": 555,
+          "qualifying_final": 530
+        },
+        "5": {
+          "eligible_windows": 151178,
+          "dropped_invalid_windows": 2826,
+          "distinct_ngrams": 149426,
+          "qualifying_frames_all_slots": 212,
+          "qualifying_initial": 56,
+          "qualifying_medial": 81,
+          "qualifying_final": 75
+        },
+        "6": {
+          "eligible_windows": 141805,
+          "dropped_invalid_windows": 2881,
+          "distinct_ngrams": 141235,
+          "qualifying_frames_all_slots": 8,
+          "qualifying_initial": 0,
+          "qualifying_medial": 2,
+          "qualifying_final": 6
+        }
+      }
+    },
+    "machine": {
+      "side": "machine",
+      "docs": 500,
+      "total_raw_tokens": 212294,
+      "total_valid_tokens": 211555,
+      "by_length": {
+        "4": {
+          "eligible_windows": 175664,
+          "dropped_invalid_windows": 1794,
+          "distinct_ngrams": 165495,
+          "qualifying_frames_all_slots": 1952,
+          "qualifying_initial": 584,
+          "qualifying_medial": 694,
+          "qualifying_final": 674
+        },
+        "5": {
+          "eligible_windows": 164137,
+          "dropped_invalid_windows": 1998,
+          "distinct_ngrams": 160330,
+          "qualifying_frames_all_slots": 535,
+          "qualifying_initial": 136,
+          "qualifying_medial": 193,
+          "qualifying_final": 206
+        },
+        "6": {
+          "eligible_windows": 152815,
+          "dropped_invalid_windows": 2150,
+          "distinct_ngrams": 151201,
+          "qualifying_frames_all_slots": 159,
+          "qualifying_initial": 40,
+          "qualifying_medial": 62,
+          "qualifying_final": 57
+        }
+      }
+    }
+  },
+  "verification_boundary_violations": 0,
+  "literature_benchmark_overview": {
+    "wu_2024_h5_overlap": 48,
+    "wu_2024_m5_overlap": 3,
+    "gb_2013_h4_overlap": 29,
+    "gb_2013_m4_overlap": 8,
+    "shao_2023_h5_overlap": 25
+  }
+}

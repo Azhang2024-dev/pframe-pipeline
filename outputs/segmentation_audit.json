@@ -1,0 +1,419 @@
+{
+  "total_checked_spans": 21088,
+  "boundary_violations_count": 0,
+  "boundary_violations_sample": [],
+  "segmentation_stats": {
+    "human": {
+      "files": 500,
+      "total_segments": 12861,
+      "total_tokens": 198579,
+      "valid_tokens": 195318,
+      "commas_recorded": 11016,
+      "boundaries": {
+        "period": 7003,
+        "newline": 1033,
+        "major_punct": 1196,
+        "bracket": 4427,
+        "other_symbol": 361,
+        "unicode_punct": 835,
+        "spaced_dash": 3
+      },
+      "protected_abbrevs": {
+        "e.g.": 244,
+        "al.": 245,
+        "vs.": 16,
+        "etc.": 16,
+        "i.e.": 99,
+        "viz.": 8,
+        "u.s.": 5,
+        "cf.": 26,
+        "p.": 58,
+        "st.": 3,
+        "pp.": 3,
+        "ca.": 2,
+        "m.d.": 1,
+        "n.d.": 1,
+        "fig.": 4,
+        "figs.": 1,
+        "sect.": 2,
+        "para.": 2,
+        "i.a.": 1,
+        "s.v.": 1,
+        "s.l.": 1
+      },
+      "invalid_tokens": {
+        "citation_abbrev": 692,
+        "numeral": 2312,
+        "non_ascii": 257
+      },
+      "spelling_merge_types": 233,
+      "spelling_merge_tokens": 762
+    },
+    "machine": {
+      "files": 500,
+      "total_segments": 11885,
+      "total_tokens": 212294,
+      "valid_tokens": 211555,
+      "commas_recorded": 12328,
+      "boundaries": {
+        "period": 9626,
+        "major_punct": 1261,
+        "newline": 1624,
+        "bracket": 362,
+        "other_symbol": 135,
+        "unicode_punct": 586
+      },
+      "protected_abbrevs": {
+        "u.s.": 8,
+        "al.": 7
+      },
+      "invalid_tokens": {
+        "non_ascii": 122,
+        "numeral": 610,
+        "citation_abbrev": 7
+      },
+      "spelling_merge_types": 185,
+      "spelling_merge_tokens": 964
+    }
+  },
+  "unprotected_period_before_lower": [
+    {
+      "side": "human",
+      "token": "g.",
+      "count": 5,
+      "sample": "[f417bba17461daf5d671c7947eacb3ebdc8fe14f.txt] d “endure, tolerate” and G. ausstehen (as well as Du. uitstaan"
+    },
+    {
+      "side": "human",
+      "token": "e.",
+      "count": 4,
+      "sample": "[f417bba17461daf5d671c7947eacb3ebdc8fe14f.txt] he present case study on E. stand “endure, tolerate” and G"
+    },
+    {
+      "side": "human",
+      "token": "venus.",
+      "count": 3,
+      "sample": "[ffae478755578968a00fc3797e2e8d299d09e7f4.txt] iants students sont have venus. come Some students came. b. T"
+    },
+    {
+      "side": "human",
+      "token": "du.",
+      "count": 2,
+      "sample": "[f417bba17461daf5d671c7947eacb3ebdc8fe14f.txt] G. ausstehen (as well as Du. uitstaan and Swed. utstå), as mos"
+    },
+    {
+      "side": "human",
+      "token": "int.",
+      "count": 1,
+      "sample": "[baedb8bf5636cf5480668bde10fd67e890d80dfe.txt] o by the OED (s.v. oops, int. and n.) and may indeed point"
+    },
+    {
+      "side": "human",
+      "token": "swed.",
+      "count": 1,
+      "sample": "[f417bba17461daf5d671c7947eacb3ebdc8fe14f.txt] well as Du. uitstaan and Swed. utstå), as most clearly trans"
+    }
+  ],
+  "legacy_508_diff": {
+    "human|n=4": {
+      "legacy_count": 100,
+      "new_pool_count": 150,
+      "new_non_gray_count": 141,
+      "legacy_status_breakdown": {
+        "GREEN": 70,
+        "RED": 19,
+        "GRAY": 9,
+        "ELIMINATED_UPSTREAM": 2
+      },
+      "eliminated_upstream_count": 2,
+      "eliminated_upstream": [
+        {
+          "frame": "at the same *",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=at the same time *, cov=0.9211)"
+        },
+        {
+          "frame": "for future research *",
+          "cause": "below_review_pool_150"
+        }
+      ],
+      "new_entries_entering_top100_non_gray": [
+        "in * study we",
+        "the case of *",
+        "between the * and",
+        "l1 and l2 *",
+        "light on the *",
+        "this study we *",
+        "we believe that *",
+        "one of the *",
+        "the effectiveness of *",
+        "as the * of",
+        "through the * of"
+      ]
+    },
+    "human|n=5": {
+      "legacy_count": 100,
+      "new_pool_count": 147,
+      "new_non_gray_count": 135,
+      "legacy_status_breakdown": {
+        "RED": 19,
+        "GRAY": 10,
+        "GREEN": 67,
+        "ELIMINATED_UPSTREAM": 4
+      },
+      "eliminated_upstream_count": 4,
+      "eliminated_upstream": [
+        {
+          "frame": "in this study * have",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=in this study we have *, cov=0.9167)"
+        },
+        {
+          "frame": "english for academic purposes *",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "it would be interesting *",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=it would be interesting to *, cov=0.9)"
+        },
+        {
+          "frame": "for future research * the",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        }
+      ],
+      "new_entries_entering_top100_non_gray": [
+        "our understanding of how *",
+        "the generalisability of * findings",
+        "this study has * that",
+        "this study has * the",
+        "to be * in the",
+        "with the * of the",
+        "to be able to *",
+        "when it comes to *",
+        "as * in this study",
+        "at the * of this",
+        "be * in terms of",
+        "beyond the scope of *",
+        "both l1 and l2 *",
+        "by the * of the",
+        "contribute to the * of"
+      ]
+    },
+    "human|n=6": {
+      "legacy_count": 8,
+      "new_pool_count": 8,
+      "new_non_gray_count": 6,
+      "legacy_status_breakdown": {
+        "RED": 3,
+        "GRAY": 2,
+        "GREEN": 3
+      },
+      "eliminated_upstream_count": 0,
+      "eliminated_upstream": [],
+      "new_entries_entering_top100_non_gray": []
+    },
+    "machine|n=4": {
+      "legacy_count": 100,
+      "new_pool_count": 150,
+      "new_non_gray_count": 144,
+      "legacy_status_breakdown": {
+        "GREEN": 40,
+        "RED": 45,
+        "ELIMINATED_UPSTREAM": 11,
+        "GRAY": 4
+      },
+      "eliminated_upstream_count": 11,
+      "eliminated_upstream": [
+        {
+          "frame": "in light of *",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=in light of the *, cov=0.9154)"
+        },
+        {
+          "frame": "in * of the",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=in light of the *, cov=0.9597)"
+        },
+        {
+          "frame": "at the same *",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=at the same time *, cov=0.9717)"
+        },
+        {
+          "frame": "at the * time",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=at the same time *, cov=0.981)"
+        },
+        {
+          "frame": "be interpreted in *",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=be interpreted in light of *, cov=0.9406)"
+        },
+        {
+          "frame": "the study's scope *",
+          "cause": "below_review_pool_150"
+        },
+        {
+          "frame": "a wider * of",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=a wider range of *, cov=0.9848)"
+        },
+        {
+          "frame": "these conclusions * be",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=these conclusions should be *, cov=0.9412)"
+        },
+        {
+          "frame": "the * time the",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "the findings show *",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=the findings show that *, cov=0.9268)"
+        },
+        {
+          "frame": "this * examined how",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=this study examined how *, cov=0.9474)"
+        }
+      ],
+      "new_entries_entering_top100_non_gray": [
+        "findings should be *",
+        "several limitations qualify *",
+        "the results * that",
+        "this paper has *",
+        "would help * how",
+        "with the * of",
+        "the * in which",
+        "future research * examine",
+        "the findings * not",
+        "would * clarify how",
+        "attention to the *",
+        "need not be *",
+        "the analysis also *",
+        "is * with the",
+        "do not * a"
+      ]
+    },
+    "machine|n=5": {
+      "legacy_count": 100,
+      "new_pool_count": 150,
+      "new_non_gray_count": 146,
+      "legacy_status_breakdown": {
+        "RED": 53,
+        "GRAY": 3,
+        "ELIMINATED_UPSTREAM": 4,
+        "GREEN": 40
+      },
+      "eliminated_upstream_count": 4,
+      "eliminated_upstream": [
+        {
+          "frame": "should be interpreted in *",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=should be * in light of, cov=0.9663)"
+        },
+        {
+          "frame": "at the same * the",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "findings should be interpreted *",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=findings should be interpreted in *, cov=0.9362)"
+        },
+        {
+          "frame": "such work * help clarify",
+          "cause": "subsumed_by_longer_frame_ge90 (parent=such work would help clarify *, cov=0.96)"
+        }
+      ],
+      "new_entries_entering_top100_non_gray": [
+        "examine larger and more *",
+        "findings do not * that",
+        "further research could test *",
+        "illustrates the value of *",
+        "is not simply a *",
+        "not be * as a",
+        "offers a * way to"
+      ]
+    },
+    "machine|n=6": {
+      "legacy_count": 100,
+      "new_pool_count": 119,
+      "new_non_gray_count": 109,
+      "legacy_status_breakdown": {
+        "RED": 42,
+        "GREEN": 39,
+        "ELIMINATED_UPSTREAM": 14,
+        "GRAY": 5
+      },
+      "eliminated_upstream_count": 14,
+      "eliminated_upstream": [
+        {
+          "frame": "light of the study's scope *",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "light of the study's * the",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "light of the * scope the",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "of the study's scope the *",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "several limitations qualify * conclusions the",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "several limitations qualify these conclusions *",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "several limitations qualify these * the",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "limitations qualify these conclusions the *",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "light of the study's limitations *",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "of the study's * the analysis",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "the study's scope the analysis *",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "of the study's limitations the *",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "the study's scope the corpus *",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        },
+        {
+          "frame": "and * at the same time",
+          "cause": "dropped_by_sentence_or_bracket_boundary_below_threshold"
+        }
+      ],
+      "new_entries_entering_top100_non_gray": [
+        "these * should not be taken",
+        "this does not mean that *",
+        "this pattern is * with the",
+        "this study set out to *",
+        "understood in light of the *",
+        "a broader range of * and",
+        "consistent with the view that *",
+        "demonstrates the value of combining *",
+        "examine a broader range of *",
+        "findings are consistent with the *",
+        "findings may not * to other",
+        "findings may not generalise to *",
+        "is * with the possibility that",
+        "pattern is consistent with the *",
+        "point to the importance of *",
+        "point to the value of *",
+        "research should * larger and more",
+        "results do not establish that *",
+        "should therefore be treated as *"
+      ]
+    }
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "benchmarks_parsed": {
+    "wu_2024_coc_5word": 99,
+    "shao_2023_wmtc_5word": 160,
+    "shao_2023_cmtc_5word": 271,
+    "gb_2013_table_a1_4word": 52,
+    "gb_2013_all_academic_4word": 73
+  },
+  "wu_2024_comparison": {
+    "wu_count": 99,
+    "wu_medial": 48,
+    "wu_final": 51,
+    "wu_median_ttr": 0.84,
+    "our_h5_clean_count": 100,
+    "our_h5_medial": 52,
+    "our_h5_final": 48,
+    "our_h5_median_ttr": 0.8125,
+    "exact_overlap_clean_top100": 48,
+    "exact_overlap_review_pool": 57,
+    "machine_m5_overlap_with_wu": 3,
+    "shared_frames_h5_wu": [
+      "a * understanding of the",
+      "a better understanding of *",
+      "a wide range of *",
+      "a wider range of *",
+      "as a result of *",
+      "as well as the *",
+      "based on the * of",
+      "between the * and the",
+      "can be used to *",
+      "for the * of the",
+      "in order to * the",
+      "in relation to the *",
+      "in terms of * and",
+      "in terms of the *",
+      "in the * of a",
+      "in the * of the",
+      "in the case of *",
+      "in the context of *",
+      "in the form of *",
+      "in the present study *",
+      "in the use of *",
+      "in this article we *",
+      "is the * of the",
+      "it * be interesting to",
+      "it is * that the",
+      "it is important to *",
+      "it would be * to",
+      "of the * of the",
+      "of the present study *",
+      "on the * of the",
+      "on the basis of *",
+      "our understanding of the *",
+      "research is needed to *",
+      "the * of the current",
+      "the * of the present",
+      "the * of this study",
+      "the extent to which *",
+      "the fact that the *",
+      "the findings of this *",
+      "the nature of the *",
+      "the relationship between * and",
+      "the results of this *",
+      "the role of * in",
+      "the ways in which *",
+      "to the * of the",
+      "understanding of the * of",
+      "we hope to have *",
+      "with the * of the"
+    ],
+    "shared_frames_m5_wu": [
+      "a wider range of *",
+      "the extent to which *",
+      "the relationship between * and"
+    ]
+  },
+  "gb_2013_comparison": {
+    "gb_table_a1_count": 52,
+    "gb_all_academic_count": 73,
+    "our_h4_clean_overlap": 29,
+    "our_h4_pool_overlap": 41,
+    "our_h4_all_acad_overlap": 29,
+    "our_h4_medial_count": 52,
+    "our_m4_clean_overlap": 8,
+    "our_m4_all_acad_overlap": 9,
+    "shared_frames_h4_gb": [
+      "and the * of",
+      "as a * of",
+      "as the * of",
+      "at the * of",
+      "by the * of",
+      "can be * to",
+      "for the * of",
+      "from the * of",
+      "in * of the",
+      "in a * of",
+      "in the * of",
+      "is the * of",
+      "it is * that",
+      "it is * to",
+      "of the * of",
+      "on the * hand",
+      "on the * of",
+      "that the * of",
+      "the * in the",
+      "the * in which",
+      "the * of a",
+      "the * of the",
+      "the * of these",
+      "the * of this",
+      "the * that the",
+      "to be * in",
+      "to be * to",
+      "to the * of",
+      "with the * of"
+    ],
+    "shared_frames_m4_gb": [
+      "and the * of",
+      "as a * of",
+      "in the * of",
+      "the * in which",
+      "the * of a",
+      "the * of the",
+      "to the * of",
+      "with the * of"
+    ]
+  },
+  "shao_2023_comparison": {
+    "wmtc_count": 160,
+    "cmtc_count": 271,
+    "h5_clean_overlap_wmtc": 25,
+    "h5_pool_overlap_wmtc": 31,
+    "h5_clean_overlap_cmtc": 24,
+    "m5_clean_overlap_wmtc": 0,
+    "shared_frames_h5_wmtc": [
+      "a * understanding of the",
+      "based on the * of",
+      "by the * of the",
+      "for the * of the",
+      "further research is * to",
+      "in order to * the",
+      "in the * of a",
+      "in the * of the",
+      "it has been * that",
+      "it is * that the",
+      "it would be * to",
+      "need to be * in",
+      "need to be * to",
+      "on the * of the",
+      "research on the * of",
+      "the * of the current",
+      "the * of the present",
+      "the * of this study",
+      "the findings * this study",
+      "the findings of * study",
+      "the results of * study",
+      "to be * in the",
+      "to the * of the",
+      "understanding of the * of",
+      "with the * of the"
+    ]
+  },
+  "lu_2018_reference": {
+    "appendix_embedded_in_pdf": false,
+    "external_url": "http://www.personal.psu.edu/xxl13/download.html",
+    "published_total_frames": 454,
+    "published_5word": 368,
+    "published_6word": 86,
+    "published_5word_structure_pct": {
+      "verb_based": 28.9,
+      "other_content": 64.3,
+      "function_word": 6.8
+    },
+    "published_6word_structure_pct": {
+      "verb_based": 54.8,
+      "other_content": 45.2,
+      "function_word": 0.0
+    }
+  },
+  "mode_sensitivity": {
+    "mode1_sentence_major_no_init": {
+      "label": "Lu et al. (2018) & Wu (2024): 句界/括号切分 + 删首留尾",
+      "sides": {
+        "human": {
+          "n=4": {
+            "qual_after_slot": 1085,
+            "retained_top100": 100,
+            "medial": 57,
+            "final": 43,
+            "median_ttr": 0.6993,
+            "median_pred": 0.1351,
+            "fixed_pct": 14.0,
+            "highly_var_pct": 48.0
+          },
+          "n=5": {
+            "qual_after_slot": 156,
+            "retained_top100": 100,
+            "medial": 53,
+            "final": 47,
+            "median_ttr": 0.8063,
+            "median_pred": 0.2222,
+            "fixed_pct": 9.0,
+            "highly_var_pct": 58.0
+          },
+          "n=6": {
+            "qual_after_slot": 8,
+            "retained_top100": 8,
+            "medial": 2,
+            "final": 6,
+            "median_ttr": 0.9445,
+            "median_pred": 0.125,
+            "fixed_pct": 0.0,
+            "highly_var_pct": 87.5
+          }
+        },
+        "machine": {
+          "n=4": {
+            "qual_after_slot": 1368,
+            "retained_top100": 100,
+            "medial": 52,
+            "final": 48,
+            "median_ttr": 0.3175,
+            "median_pred": 0.3598,
+            "fixed_pct": 47.0,
+            "highly_var_pct": 17.0
+          },
+          "n=5": {
+            "qual_after_slot": 399,
+            "retained_top100": 100,
+            "medial": 42,
+            "final": 58,
+            "median_ttr": 0.355,
+            "median_pred": 0.4444,
+            "fixed_pct": 45.0,
+            "highly_var_pct": 23.0
+          },
+          "n=6": {
+            "qual_after_slot": 119,
+            "retained_top100": 100,
+            "medial": 57,
+            "final": 43,
+            "median_ttr": 0.3,
+            "median_pred": 0.6154,
+            "fixed_pct": 53.0,
+            "highly_var_pct": 21.0
+          }
+        }
+      }
+    },
+    "mode2_strict_all_punct_no_init": {
+      "label": "Gray & Biber (2013) & Yan et al. (2024): 严禁跨逗号全标点切分 + 删首留尾",
+      "sides": {
+        "human": {
+          "n=4": {
+            "qual_after_slot": 991,
+            "retained_top100": 100,
+            "medial": 56,
+            "final": 44,
+            "median_ttr": 0.7,
+            "median_pred": 0.1333,
+            "fixed_pct": 12.0,
+            "highly_var_pct": 49.0
+          },
+          "n=5": {
+            "qual_after_slot": 134,
+            "retained_top100": 100,
+            "medial": 57,
+            "final": 43,
+            "median_ttr": 0.8182,
+            "median_pred": 0.2291,
+            "fixed_pct": 6.0,
+            "highly_var_pct": 63.0
+          },
+          "n=6": {
+            "qual_after_slot": 4,
+            "retained_top100": 4,
+            "medial": 2,
+            "final": 2,
+            "median_ttr": 0.9445,
+            "median_pred": 0.1667,
+            "fixed_pct": 0.0,
+            "highly_var_pct": 75.0
+          }
+        },
+        "machine": {
+          "n=4": {
+            "qual_after_slot": 1262,
+            "retained_top100": 100,
+            "medial": 51,
+            "final": 49,
+            "median_ttr": 0.3072,
+            "median_pred": 0.3738,
+            "fixed_pct": 50.0,
+            "highly_var_pct": 16.0
+          },
+          "n=5": {
+            "qual_after_slot": 366,
+            "retained_top100": 100,
+            "medial": 43,
+            "final": 57,
+            "median_ttr": 0.355,
+            "median_pred": 0.4444,
+            "fixed_pct": 45.0,
+            "highly_var_pct": 24.0
+          },
+          "n=6": {
+            "qual_after_slot": 108,
+            "retained_top100": 100,
+            "medial": 56,
+            "final": 44,
+            "median_ttr": 0.3,
+            "median_pred": 0.6154,
+            "fixed_pct": 53.0,
+            "highly_var_pct": 20.0
+          }
+        }
+      }
+    },
+    "mode3_sentence_major_medial_only": {
+      "label": "Römer (2010) / Garner (2016) / Chen (2023): 句界切分 + 仅中位槽",
+      "sides": {
+        "human": {
+          "n=4": {
+            "qual_after_slot": 555,
+            "retained_top100": 100,
+            "medial": 100,
+            "final": 0,
+            "median_ttr": 0.6786,
+            "median_pred": 0.1519,
+            "fixed_pct": 12.0,
+            "highly_var_pct": 47.0
+          },
+          "n=5": {
+            "qual_after_slot": 81,
+            "retained_top100": 80,
+            "medial": 80,
+            "final": 0,
+            "median_ttr": 0.75,
+            "median_pred": 0.3205,
+            "fixed_pct": 12.5,
+            "highly_var_pct": 52.5
+          },
+          "n=6": {
+            "qual_after_slot": 2,
+            "retained_top100": 2,
+            "medial": 2,
+            "final": 0,
+            "median_ttr": 0.7222,
+            "median_pred": 0.2777,
+            "fixed_pct": 0.0,
+            "highly_var_pct": 50.0
+          }
+        },
+        "machine": {
+          "n=4": {
+            "qual_after_slot": 694,
+            "retained_top100": 100,
+            "medial": 100,
+            "final": 0,
+            "median_ttr": 0.183,
+            "median_pred": 0.4881,
+            "fixed_pct": 62.0,
+            "highly_var_pct": 14.0
+          },
+          "n=5": {
+            "qual_after_slot": 193,
+            "retained_top100": 100,
+            "medial": 100,
+            "final": 0,
+            "median_ttr": 0.2697,
+            "median_pred": 0.5736,
+            "fixed_pct": 64.0,
+            "highly_var_pct": 8.0
+          },
+          "n=6": {
+            "qual_after_slot": 62,
+            "retained_top100": 62,
+            "medial": 62,
+            "final": 0,
+            "median_ttr": 0.2361,
+            "median_pred": 0.7,
+            "fixed_pct": 71.0,
+            "highly_var_pct": 4.8
+          }
+        }
+      }
+    },
+    "mode4_strict_all_punct_medial_only": {
+      "label": "最严格组合（Gray & Biber 2013 全标点 + 仅中位槽）",
+      "sides": {
+        "human": {
+          "n=4": {
+            "qual_after_slot": 507,
+            "retained_top100": 100,
+            "medial": 100,
+            "final": 0,
+            "median_ttr": 0.6814,
+            "median_pred": 0.145,
+            "fixed_pct": 11.0,
+            "highly_var_pct": 48.0
+          },
+          "n=5": {
+            "qual_after_slot": 75,
+            "retained_top100": 74,
+            "medial": 74,
+            "final": 0,
+            "median_ttr": 0.75,
+            "median_pred": 0.3205,
+            "fixed_pct": 8.1,
+            "highly_var_pct": 54.1
+          },
+          "n=6": {
+            "qual_after_slot": 2,
+            "retained_top100": 2,
+            "medial": 2,
+            "final": 0,
+            "median_ttr": 0.7222,
+            "median_pred": 0.2777,
+            "fixed_pct": 0.0,
+            "highly_var_pct": 50.0
+          }
+        },
+        "machine": {
+          "n=4": {
+            "qual_after_slot": 644,
+            "retained_top100": 100,
+            "medial": 100,
+            "final": 0,
+            "median_ttr": 0.183,
+            "median_pred": 0.4881,
+            "fixed_pct": 62.0,
+            "highly_var_pct": 12.0
+          },
+          "n=5": {
+            "qual_after_slot": 178,
+            "retained_top100": 100,
+            "medial": 100,
+            "final": 0,
+            "median_ttr": 0.2697,
+            "median_pred": 0.5556,
+            "fixed_pct": 64.0,
+            "highly_var_pct": 7.0
+          },
+          "n=6": {
+            "qual_after_slot": 58,
+            "retained_top100": 58,
+            "medial": 58,
+            "final": 0,
+            "median_ttr": 0.2361,
+            "median_pred": 0.7,
+            "fixed_pct": 72.4,
+            "highly_var_pct": 5.2
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+﻿side,n,frame,slot_position,occurrences,doc_range,n_fillers,ttr,top_filler,top_filler_share,reason,parent_n,parent_frame,covered_occ,coverage
+human,5,this paper we have *,final,24,23,19,0.7917,proposed,0.125,subsumed_by_longer_frame_ge90,6,in this paper we have *,24,1.0
+human,5,in this study * have,medial,12,11,2,0.1667,we,0.9167,subsumed_by_longer_frame_ge90,6,in this study we have *,11,0.9167
+human,5,this study we have *,final,11,10,9,0.8182,explored,0.1818,subsumed_by_longer_frame_ge90,6,in this study we have *,11,1.0
+human,5,it would be interesting *,final,10,10,2,0.2,to,0.9,subsumed_by_longer_frame_ge90,6,it would be interesting to *,9,0.9
+human,5,findings of this study *,final,10,9,10,1.0,also,0.1,subsumed_by_longer_frame_ge90,6,the findings of this study *,9,0.9
+human,5,terms of the * of,medial,9,9,9,1.0,size,0.1111,subsumed_by_longer_frame_ge90,6,in terms of the * of,9,1.0
+human,5,the same time the *,final,9,9,9,1.0,findings,0.1111,subsumed_by_longer_frame_ge90,6,at the same time the *,9,1.0
+human,5,would be interesting to *,final,9,9,8,0.8889,explore,0.2222,subsumed_by_longer_frame_ge90,6,it would be interesting to *,9,1.0
+human,5,the other hand the *,final,8,8,8,1.0,controlled,0.125,subsumed_by_longer_frame_ge90,6,on the other hand the *,8,1.0
+human,4,this * we have,medial,48,45,8,0.1667,paper,0.5,subsumed_by_longer_frame_ge90,5,in this * we have,44,0.9167
+human,4,this paper we *,final,44,39,17,0.3864,have,0.5455,subsumed_by_longer_frame_ge90,5,in this paper we *,43,0.9773
+human,4,at the same *,final,38,34,2,0.0526,time,0.9737,subsumed_by_longer_frame_ge90,5,at the same time *,35,0.9211
+human,4,the same time *,final,37,35,22,0.5946,the,0.2432,subsumed_by_longer_frame_ge90,5,at the same time *,35,0.9459
+human,4,the other hand *,final,35,32,22,0.6286,the,0.2571,subsumed_by_longer_frame_ge90,5,on the other hand *,35,1.0
+human,4,this paper * have,medial,31,30,2,0.0645,we,0.7742,subsumed_by_longer_frame_ge90,5,in this paper * have,31,1.0
+human,4,extent to which *,final,28,27,24,0.8571,the,0.1429,subsumed_by_longer_frame_ge90,5,the extent to which *,28,1.0
+human,4,the context of *,final,25,23,21,0.84,the,0.12,subsumed_by_longer_frame_ge90,5,in the context of *,23,0.92
+human,4,in * context of,medial,25,22,2,0.08,the,0.92,subsumed_by_longer_frame_ge90,5,in the context of *,23,0.92
+human,4,the one hand *,final,23,20,18,0.7826,and,0.1739,subsumed_by_longer_frame_ge90,5,on the one hand *,23,1.0
+machine,5,be * in light of,medial,123,123,6,0.0488,interpreted,0.7724,subsumed_by_longer_frame_ge90,6,be * in light of the,116,0.9431
+machine,5,should be * in light,medial,107,107,5,0.0467,interpreted,0.8037,subsumed_by_longer_frame_ge90,6,should be * in light of,107,1.0
+machine,5,light of the study's *,final,101,101,9,0.0891,scope,0.703,subsumed_by_longer_frame_ge90,6,in light of the study's *,101,1.0
+machine,5,interpreted in light of *,final,95,95,3,0.0316,the,0.9474,subsumed_by_longer_frame_ge90,6,be interpreted in light of *,95,1.0
+machine,5,should be interpreted in *,final,89,89,4,0.0449,light,0.9663,subsumed_by_longer_frame_ge90,6,should be * in light of,86,0.9663
+machine,5,light of the * scope,medial,73,73,2,0.0274,study's,0.9726,subsumed_by_longer_frame_ge90,6,in light of the * scope,73,1.0
+machine,5,conclusions should be * in,medial,51,51,5,0.098,interpreted,0.6863,subsumed_by_longer_frame_ge90,6,conclusions should be * in light,50,0.9804
+machine,5,findings should be * in,medial,49,49,3,0.0612,interpreted,0.898,subsumed_by_longer_frame_ge90,6,findings should be * in light,46,0.9388
+machine,5,study has examined how *,final,48,48,45,0.9375,members,0.0417,subsumed_by_longer_frame_ge90,6,this study has examined how *,48,1.0
+machine,5,findings should be interpreted *,final,47,47,3,0.0638,in,0.9362,subsumed_by_longer_frame_ge90,6,findings should be interpreted in *,44,0.9362
+machine,5,the same time the *,final,47,47,33,0.7021,findings,0.1489,subsumed_by_longer_frame_ge90,6,at the same time the *,47,1.0
+machine,5,the * should be interpreted,medial,42,42,3,0.0714,findings,0.7619,subsumed_by_longer_frame_ge90,6,the * should be interpreted in,42,1.0
+machine,5,the findings should be *,final,36,36,3,0.0833,interpreted,0.8889,subsumed_by_longer_frame_ge90,6,the findings should be * in,35,0.9722
+machine,5,not be taken to *,final,26,26,6,0.2308,mean,0.6923,subsumed_by_longer_frame_ge90,6,should not be taken to *,25,0.9615
+machine,5,such work * help clarify,medial,25,25,2,0.08,would,0.96,subsumed_by_longer_frame_ge90,6,such work would help clarify *,24,0.96
+machine,5,work would help clarify *,final,24,24,5,0.2083,how,0.5833,subsumed_by_longer_frame_ge90,6,such work would help clarify *,24,1.0
+machine,5,wider range of * and,medial,22,22,17,0.7727,constructions,0.1818,subsumed_by_longer_frame_ge90,6,a wider range of * and,22,1.0
+machine,5,be taken to * that,medial,21,21,4,0.1905,mean,0.8571,subsumed_by_longer_frame_ge90,6,not be taken to * that,20,0.9524
+machine,5,with the possibility that *,final,21,21,20,0.9524,the,0.0952,subsumed_by_longer_frame_ge90,6,consistent with the possibility that *,19,0.9048
+machine,5,work would * clarify how,medial,20,20,2,0.1,help,0.7,subsumed_by_longer_frame_ge90,6,such work would * clarify how,20,1.0
+machine,5,work would help * how,medial,19,19,3,0.1579,clarify,0.7368,subsumed_by_longer_frame_ge90,6,such work would help * how,19,1.0
+machine,5,taken to mean that *,final,18,18,18,1.0,report,0.0556,subsumed_by_longer_frame_ge90,6,be taken to mean that *,18,1.0
+machine,5,not be taken as *,final,15,15,6,0.4,evidence,0.4,subsumed_by_longer_frame_ge90,6,should not be taken as *,14,0.9333
+machine,5,are * with the possibility,medial,14,14,2,0.1429,consistent,0.8571,subsumed_by_longer_frame_ge90,6,are * with the possibility that,13,0.9286
+machine,5,could examine a * range,medial,14,14,2,0.1429,wider,0.7143,subsumed_by_longer_frame_ge90,6,could examine a * range of,14,1.0
+machine,5,considered in light of *,final,13,13,2,0.1538,the,0.9231,subsumed_by_longer_frame_ge90,6,be considered in light of *,13,1.0
+machine,5,could * a wider range,medial,13,13,2,0.1538,examine,0.7692,subsumed_by_longer_frame_ge90,6,could * a wider range of,13,1.0
+machine,5,pattern is consistent with *,final,13,13,6,0.4615,the,0.6154,subsumed_by_longer_frame_ge90,6,this pattern is consistent with *,13,1.0
+machine,5,such * would clarify how,medial,13,13,2,0.1538,work,0.9231,subsumed_by_longer_frame_ge90,6,such work would clarify how *,12,0.9231
+machine,5,the * should nevertheless be,medial,13,13,4,0.3077,findings,0.4615,subsumed_by_longer_frame_ge90,6,the * should nevertheless be interpreted,12,0.9231
+machine,5,not be * as evidence,medial,12,12,4,0.3333,taken,0.5,subsumed_by_longer_frame_ge90,6,should not be * as evidence,11,0.9167
+machine,5,not be assumed to *,final,12,12,5,0.4167,apply,0.4167,subsumed_by_longer_frame_ge90,6,should not be assumed to *,12,1.0
+machine,5,research could * a wider,medial,12,12,2,0.1667,examine,0.75,subsumed_by_longer_frame_ge90,6,research could * a wider range,12,1.0
+machine,5,simply a matter of *,final,12,12,12,1.0,adding,0.0833,subsumed_by_longer_frame_ge90,6,not simply a matter of *,12,1.0
+machine,5,study has examined the *,final,12,12,12,1.0,conditions,0.0833,subsumed_by_longer_frame_ge90,6,this study has examined the *,11,0.9167
+machine,5,the findings * the value,medial,12,12,6,0.5,underscore,0.5,subsumed_by_longer_frame_ge90,6,the findings * the value of,12,1.0
+machine,5,the present study * whether,medial,12,12,2,0.1667,examined,0.9167,subsumed_by_longer_frame_ge90,6,the present study examined whether *,11,0.9167
+machine,5,the study * the value,medial,12,12,4,0.3333,demonstrates,0.6667,subsumed_by_longer_frame_ge90,6,the study * the value of,12,1.0
+machine,5,these findings should be *,final,12,12,2,0.1667,interpreted,0.8333,subsumed_by_longer_frame_ge90,6,these findings should be * in,11,0.9167
+machine,5,this * has examined the,medial,12,12,2,0.1667,study,0.9167,subsumed_by_longer_frame_ge90,6,this study has examined the *,11,0.9167
+machine,5,work would clarify how *,final,12,12,12,1.0,voice,0.0833,subsumed_by_longer_frame_ge90,6,such work would clarify how *,12,1.0
+machine,5,and more diverse samples *,final,11,11,8,0.7273,compare,0.1818,subsumed_by_longer_frame_ge90,6,larger and more diverse samples *,11,1.0
+machine,5,present study examined whether *,final,11,11,11,1.0,different,0.0909,subsumed_by_longer_frame_ge90,6,the present study examined whether *,11,1.0
+machine,5,research * examine a wider,medial,11,11,2,0.1818,could,0.8182,subsumed_by_longer_frame_ge90,6,research * examine a wider range,11,1.0
+machine,5,research * examine larger and,medial,11,11,2,0.1818,should,0.5455,subsumed_by_longer_frame_ge90,6,research * examine larger and more,11,1.0
+machine,4,in light of *,final,130,130,5,0.0385,the,0.9154,subsumed_by_longer_frame_ge90,5,in light of the *,119,0.9154
+machine,4,in * of the,medial,124,123,4,0.0323,light,0.9597,subsumed_by_longer_frame_ge90,5,in light of the *,119,0.9597
+machine,4,be * in light,medial,123,123,6,0.0488,interpreted,0.7724,subsumed_by_longer_frame_ge90,6,be * in light of the,116,0.9431
+machine,4,light of the *,final,119,119,16,0.1345,study's,0.8487,subsumed_by_longer_frame_ge90,5,in light of the *,119,1.0
+machine,4,at the same *,final,106,106,3,0.0283,time,0.9717,subsumed_by_longer_frame_ge90,5,at the same time *,103,0.9717
+machine,4,at the * time,medial,105,104,2,0.019,same,0.981,subsumed_by_longer_frame_ge90,5,at the same time *,103,0.981
+machine,4,the same time *,final,103,103,41,0.3981,the,0.4563,subsumed_by_longer_frame_ge90,5,at the same time *,103,1.0
+machine,4,be interpreted in *,final,101,101,6,0.0594,light,0.9406,subsumed_by_longer_frame_ge90,6,be interpreted in light of *,95,0.9406
+machine,4,of the study's *,final,101,101,9,0.0891,scope,0.703,subsumed_by_longer_frame_ge90,6,in light of the study's *,101,1.0
+machine,4,study has examined *,final,86,86,24,0.2791,how,0.5698,subsumed_by_longer_frame_ge90,5,this study has examined *,85,0.9884
+machine,4,of the * scope,medial,73,73,2,0.0274,study's,0.9726,subsumed_by_longer_frame_ge90,6,in light of the * scope,73,1.0
+machine,4,a wider * of,medial,66,64,2,0.0303,range,0.9848,subsumed_by_longer_frame_ge90,5,a wider range of *,65,0.9848
+machine,4,wider range of *,final,65,64,55,0.8462,constructions,0.0615,subsumed_by_longer_frame_ge90,5,a wider range of *,65,1.0
+machine,4,study has * how,medial,61,61,5,0.082,examined,0.8033,subsumed_by_longer_frame_ge90,5,this study has * how,60,0.9836
+machine,4,these conclusions * be,medial,51,51,2,0.0392,should,0.9412,subsumed_by_longer_frame_ge90,5,these conclusions should be *,48,0.9412
+machine,4,same time the *,final,47,47,33,0.7021,findings,0.1489,subsumed_by_longer_frame_ge90,6,at the same time the *,47,1.0
+machine,4,work would help *,final,42,42,6,0.1429,clarify,0.5714,subsumed_by_longer_frame_ge90,5,such work would help *,42,1.0
+machine,4,not be taken *,final,41,41,2,0.0488,to,0.6341,subsumed_by_longer_frame_ge90,5,should not be taken *,39,0.9512
+machine,4,the findings show *,final,41,41,3,0.0732,that,0.9512,subsumed_by_longer_frame_ge90,5,the findings show that *,38,0.9268
+machine,4,this * examined how,medial,38,38,2,0.0526,study,0.9737,subsumed_by_longer_frame_ge90,5,this study examined how *,36,0.9474
+machine,4,offers a way *,final,32,32,2,0.0625,to,0.9688,subsumed_by_longer_frame_ge90,5,offers a way to *,31,0.9688
+machine,4,work would * clarify,medial,31,31,2,0.0645,help,0.7742,subsumed_by_longer_frame_ge90,5,such work would * clarify,31,1.0
+machine,4,broader range of *,final,30,30,27,0.9,linguistic,0.0667,subsumed_by_longer_frame_ge90,5,a broader range of *,29,0.9667
+machine,4,and more diverse *,final,29,29,8,0.2759,samples,0.3793,subsumed_by_longer_frame_ge90,5,larger and more diverse *,28,0.9655
+machine,4,limitations qualify * conclusions,medial,29,29,2,0.069,these,0.8621,subsumed_by_longer_frame_ge90,5,several limitations qualify * conclusions,29,1.0
+machine,4,limitations qualify these *,final,27,27,3,0.1111,conclusions,0.9259,subsumed_by_longer_frame_ge90,5,several limitations qualify these *,27,1.0

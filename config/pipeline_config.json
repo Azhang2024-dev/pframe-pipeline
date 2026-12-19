@@ -1,0 +1,45 @@
+{
+  "project": "pframe-pipeline",
+  "description": "Sentence-bounded, variant-floor-free (floor=1) phrase-frame extraction, token-span subsumption, raw-text verification, and literature benchmarking pipeline.",
+  "corpora": {
+    "human": {
+      "dir": "D:/毕业论文-短语框架人机对比/_交付_全数据_2026-11-19/01_语料/01_人类_结论段_txt",
+      "label": "Human-authored Conclusions Corpus (HCC)"
+    },
+    "machine": {
+      "dir": "D:/毕业论文-短语框架人机对比/_交付_全数据_2026-11-19/01_语料/03_机器_结论段_txt",
+      "label": "AI-generated Conclusions Corpus (ACC)"
+    }
+  },
+  "segmentation": {
+    "boundary_mode": "sentence_major",
+    "split_on_commas": false,
+    "preserve_internal_hyphens": true,
+    "preserve_internal_apostrophes": true,
+    "exclude_numerals": true,
+    "preserve_linguistic_codes": true,
+    "linguistic_codes": ["l1", "l2", "l3", "lx"],
+    "exclude_non_ascii_tokens": true,
+    "normalize_uk_us_spelling": true
+  },
+  "extraction": {
+    "lengths": [4, 5, 6],
+    "variant_floor": 1,
+    "min_frame_freq": 8,
+    "min_doc_range": 5,
+    "min_variants": 2
+  },
+  "selection": {
+    "slot_policy": "exclude_initial",
+    "subsumption_threshold": 0.90,
+    "target_top_n": 100,
+    "review_pool_n": 150
+  },
+  "literature_benchmarks": {
+    "wu_2024_md": "D:/毕业论文-短语框架人机对比/04_文献库/中文学位论文/吴思婷(2024)_短语框架视角下应用语言学论文语篇内部差异研究.md",
+    "shao_2023_md": "D:/毕业论文-短语框架人机对比/04_文献库/短语框架文献_md/中西应用语言学硕士论文结论部分短语框架对比研究_邵静.md",
+    "lu_2018_md": "D:/毕业论文-短语框架人机对比/04_文献库/OCR全文输出/Lu et al. - 2018 - A phrase-frame list for social science research article introductions.pdf-c3a48baa-d01b-4dd0-b89f-4fd7e3aba827/Lu et al. - 2018 - A phrase-frame list for social science research article .md",
+    "gb_2013_excel": "D:/毕业论文-短语框架人机对比/07_正文写作/两位原学者分类规则与全部框架全量整理_GrayBiber2013_SimpsonVlachEllis2010.xlsx",
+    "legacy_508_lists": "D:/毕业论文-短语框架人机对比/_交付_全数据_2026-11-19/04_最终结果/out_final/lists.json"
+  }
+}

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / Office lock files
+~$*.xlsx
+~$*.docx
+.DS_Store
+Thumbs.db
+
+# Never commit raw copyrighted journal articles or PDFs
+raw_corpora/
+*.pdf
