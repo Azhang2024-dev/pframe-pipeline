@@ -48,9 +48,10 @@ pframe-pipeline/
 │   ├── benchmark_literature.py       # Cross-literature overlap & 4-regime sensitivity check
 │   └── export_review_excel.py        # 6-sheet dynamic-row-height review Excel generator
 ├── docs/
-│   ├── segmentation_and_filtering_protocol.md  # Full auditable methodology & exclusion rulebook
-│   ├── segmentation_verification_report.md     # Raw-text 0-violation check & legacy-508 diff
-│   └── literature_benchmark_report.md          # Cross-study overlap & 4-regime sensitivity
+│   ├── segmentation_and_filtering_protocol.md   # Plain-style Chapter 4 extraction & filtering notes
+│   ├── literature_screening_narrative_survey.md # 15-study verbatim survey of how scholars write screening methods
+│   ├── segmentation_verification_report.md      # Raw-text 0-violation check & legacy-508 diff
+│   └── literature_benchmark_report.md           # Cross-study overlap & 4-regime sensitivity
 ├── outputs/
 │   ├── candidates_prescreened_all.csv
 │   ├── subsumed_90pct_trace.csv
